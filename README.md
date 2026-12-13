@@ -10,7 +10,7 @@ Korean uses two number systems, and which one is right depends on the word that 
 '회의는 이천이십육 년 십이월 십삼 일 열다섯 시 삼십 분, 참석자 스물한 명, 회비 만이천오백 원입니다.'
 ```
 
-- No dependencies, Python 3.9+, pure functions
+- No dependencies, Python 3.10+, pure functions
 - Native vs Sino-Korean chosen by the counter: `3개 → 세 개`, `3개월 → 삼 개월`, `20살 → 스무 살`, `1번째 → 첫 번째`
 - Dates and times: `2026. 6. 1.`, `2026-12-13`, `15:30`, `09:05:07`, `6월 → 유월`, `10월 → 시월`
 - Money: `12,500원`, `$20`, `₩5,000`, `€3.5`
