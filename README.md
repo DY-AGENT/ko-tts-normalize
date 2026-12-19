@@ -1,5 +1,9 @@
 # ko-tts-normalize
 
+[![tests](https://github.com/DY-AGENT/ko-tts-normalize/actions/workflows/test.yml/badge.svg)](https://github.com/DY-AGENT/ko-tts-normalize/actions/workflows/test.yml)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 **Make Korean text-to-speech read numbers correctly: `사과 3개` → `사과 세 개`, not `사과 삼 개`.**
 
 Korean uses two number systems, and which one is right depends on the word that follows. Many TTS engines and LLM voice pipelines get this wrong, so the voice says "삼 개", "육월" or "공일공 다시 일이삼사" where a person would say "세 개", "유월" and "공일공 일이삼사". `ko-tts-normalize` rewrites the numbers in a sentence into the words a Korean speaker would actually say, before the text reaches the TTS model.
